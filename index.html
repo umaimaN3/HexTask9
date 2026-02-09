@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Galaxy | CSS & JS Animation Showcase</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Animation Galaxy</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#animations">Animations</a>
+                <a href="#interactive">Interactive</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1 class="reveal">Bring Your Website to Life</h1>
+        <p class="reveal delay-1">Explore the power of CSS and JavaScript animations with timed delays, transitions, and interactive elements that create engaging user experiences.</p>
+        <a href="#animations" class="cta-button reveal delay-2">Explore Animations</a>
+    </section>
+
+    <!-- Animation Showcase Section -->
+    <section id="animations">
+        <h2 class="section-title reveal">Animation Showcase</h2>
+        <div class="animation-grid">
+            <div class="animation-card reveal delay-1">
+                <h3 class="card-title"><i class="fas fa-cloud"></i> Floating Elements</h3>
+                <div class="floating-container">
+                    <div class="floating-element"></div>
+                    <div class="floating-element"></div>
+                    <div class="floating-element"></div>
+                    <div class="floating-element"></div>
+                </div>
+                <p>CSS keyframe animation with delay for each element creating a floating effect.</p>
+            </div>
+
+            <div class="animation-card reveal delay-2">
+                <h3 class="card-title"><i class="fas fa-spinner"></i> Loading Animation</h3>
+                <div class="loading-container">
+                    <div class="loading-circle"></div>
+                </div>
+                <p>Smooth infinite rotation animation with CSS keyframes for loading states.</p>
+            </div>
+
+            <div class="animation-card reveal delay-3">
+                <h3 class="card-title"><i class="fas fa-basketball-ball"></i> Bouncing Ball</h3>
+                <div class="bounce-container">
+                    <div class="bounce-ball"></div>
+                </div>
+                <p>Alternating bounce animation with transform and timing function.</p>
+            </div>
+
+            <div class="animation-card reveal delay-4">
+                <h3 class="card-title"><i class="fas fa-keyboard"></i> Typing Effect</h3>
+                <div class="typing-container">
+                    <div class="typing-text" id="typing-text">Animation!</div>
+                </div>
+                <p>JavaScript typing simulation with blinking cursor animation.</p>
+            </div>
+
+            <div class="animation-card reveal delay-5">
+                <h3 class="card-title"><i class="fas fa-play-circle"></i> Button Animation</h3>
+                <div class="button-container">
+                    <button class="animated-button" id="animated-button">Hover Me!</button>
+                </div>
+                <p>Interactive button with hover effects and gradient transition.</p>
+            </div>
+
+            <div class="animation-card reveal delay-6">
+                <h3 class="card-title"><i class="fas fa-sliders-h"></i> Interactive Animation</h3>
+                <div class="button-container">
+                    <button class="animated-button" id="trigger-animation">Trigger Animation</button>
+                </div>
+                <p>JavaScript-triggered animation with dynamic effects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Section -->
+    <section id="interactive">
+        <div class="interactive-section reveal">
+            <h2 class="section-title">Interactive Animation Playground</h2>
+            <p>Change colors and see animations in real-time. Each change triggers a new animation sequence.</p>
+            
+            <div class="color-picker">
+                <div class="color-option active" style="background-color: #6c63ff;" data-color="#6c63ff"></div>
+                <div class="color-option" style="background-color: #ff6584;" data-color="#ff6584"></div>
+                <div class="color-option" style="background-color: #36d1dc;" data-color="#36d1dc"></div>
+                <div class="color-option" style="background-color: #4cc9b0;" data-color="#4cc9b0"></div>
+                <div class="color-option" style="background-color: #ff9a76;" data-color="#ff9a76"></div>
+            </div>
+            
+            <div class="interactive-box" id="interactive-box"></div>
+            
+            <p>Click the buttons below to trigger different animations</p>
+            <div style="margin-top: 2rem;">
+                <button class="animated-button" id="bounce-btn">Bounce</button>
+                <button class="animated-button" id="spin-btn">Spin</button>
+                <button class="animated-button" id="shake-btn">Shake</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about" class="reveal delay-1">
+        <h2 class="section-title">Animation Galaxy</h2>
+        <p>Showcasing the power of CSS and JavaScript animations with timed delays and interactive elements.</p>
+        
+        <div class="social-links">
+            <a href="#" class="social-icon"><i class="fab fa-codepen"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-css3-alt"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-js-square"></i></a>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2023 Animation Galaxy. All animations created with HTML, CSS, and JavaScript.</p>
+            <p style="margin-top: 0.5rem;">Hover, click, and scroll to discover all animations!</p>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
